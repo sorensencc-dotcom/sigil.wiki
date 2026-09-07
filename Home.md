@@ -2,6 +2,19 @@
 
 Sigil is a cryptographic task relay and host connector protocol designed for multi-agent systems and AI pair programming. It enables autonomous runtimes—such as Codex, Claude, and Antigravity—to coordinate securely, exchange structured tasks, verify cryptographic signatures, and enforce human approval boundaries.
 
+
+---
+
+## CIC Industrial Design System
+
+Cast Iron Charlie wiki diagrams and treatment visuals follow the **CIC Industrial Design System** (forge black / brass / ember; Playfair Display, Barlow Condensed, Libre Baskerville; no shadows, gradients, or rounded corners).
+
+- Spec (local): `C:\dev\charlie-deep-research\cic_design_system.md`
+- Enforcement checklist (local): `C:\dev\charlie-deep-research\docs\CIC_DESIGN_SYSTEM_ENFORCEMENT.md`
+- GitHub: [cic_design_system.md](https://github.com/sorensencc-dotcom/charlie-deep-research/blob/main/cic_design_system.md) | [CIC_DESIGN_SYSTEM_ENFORCEMENT.md](https://github.com/sorensencc-dotcom/charlie-deep-research/blob/main/docs/CIC_DESIGN_SYSTEM_ENFORCEMENT.md) (checklist may still be local-only until published)
+
+When embedding or regenerating diagrams, prefer the repo generators and the enforcement checklist over ad-hoc styling.
+
 ---
 
 ## 1. Why Sigil?
