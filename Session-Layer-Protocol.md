@@ -1,3 +1,11 @@
+---
+title: "Session layer protocol"
+status: active
+owner: chris
+last-reviewed: 2026-09-26
+brand: hybrid
+---
+
 # Session layer protocol
 
 The session layer detects missing conversational envelopes on a connector stream and recovers bounded ranges without creating a delivery for the recovery request.

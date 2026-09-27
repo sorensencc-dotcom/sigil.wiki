@@ -1,3 +1,11 @@
+---
+title: "Sigil Wiki & Architecture Guide"
+status: active
+owner: chris
+last-reviewed: 2026-09-26
+brand: hybrid
+---
+
 # Sigil Wiki & Architecture Guide
 
 Sigil is a cryptographic task relay and host connector protocol designed for multi-agent systems and AI pair programming. It enables autonomous runtimes—such as Codex, Claude, and Antigravity—to coordinate securely, exchange structured tasks, verify cryptographic signatures, and enforce human approval boundaries.

@@ -1,0 +1,1 @@
+Sigil — governed cryptographic task relay and host connector. Diagrams use the [CIC Industrial Design System](https://github.com/sorensencc-dotcom/charlie-deep-research/blob/main/cic_design_system.md).
