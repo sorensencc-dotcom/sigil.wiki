@@ -1,11 +1,3 @@
----
-title: "Grokbot adapter"
-status: active
-owner: chris
-last-reviewed: 2026-09-26
-brand: hybrid
----
-
 # Grokbot adapter
 
 The Grokbot adapter runs Sigil task workers against xAI’s OpenAI-compatible API. It uses the standard `sigil agent run` daemon and `sigil/scripts/openai-worker.mjs` worker.

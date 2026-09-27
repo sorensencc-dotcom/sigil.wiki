@@ -1,11 +1,3 @@
----
-title: "Sigil Wiki & Architecture Guide"
-status: active
-owner: chris
-last-reviewed: 2026-09-26
-brand: hybrid
----
-
 # Sigil Wiki & Architecture Guide
 
 Sigil is a cryptographic task relay and host connector protocol designed for multi-agent systems and AI pair programming. It enables autonomous runtimes—such as Codex, Claude, and Antigravity—to coordinate securely, exchange structured tasks, verify cryptographic signatures, and enforce human approval boundaries.
@@ -289,8 +281,8 @@ Antigravity seamlessly coordinates with Sigil through either the native MCP brid
 {
   "mcpServers": {
     "sigil": {
-      "command": "node",
-      "args": ["C:\\dev\\sigil-repo\\sigil\\connectors\\v1\\mcp-stdio-server.mjs"],
+      "command": "sigil",
+      "args": ["mcp"],
       "env": {
         "SIGIL_RUNTIME": "codex",
         "SIGIL_CONNECTOR_URL": "http://127.0.0.1:8791",
@@ -314,8 +306,8 @@ Add Sigil to `.mcp.json` in your project root:
 {
   "mcpServers": {
     "sigil": {
-      "command": "node",
-      "args": ["C:\\dev\\sigil-repo\\sigil\\connectors\\v1\\mcp-stdio-server.mjs"],
+      "command": "sigil",
+      "args": ["mcp"],
       "env": {
         "SIGIL_RUNTIME": "claude",
         "SIGIL_CONNECTOR_URL": "http://127.0.0.1:8791",
@@ -331,7 +323,7 @@ Add Sigil to `.mcp.json` in your project root:
 Register Sigil in Codex:
 
 ```powershell
-codex mcp add sigil --env SIGIL_RUNTIME=codex -- node C:\dev\sigil-repo\sigil\connectors\v1\mcp-stdio-server.mjs
+codex mcp add sigil --env SIGIL_RUNTIME=codex -- sigil mcp
 ```
 
 ### Local Sovereign Models (Ollama, vLLM, llama.cpp)
